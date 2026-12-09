@@ -6,7 +6,7 @@
 $current_page = $current_page ?? 'dashboard';
 ?>
 <aside class="app-sidebar">
-    <!-- Sidebar Header / Brand -->
+    <!-- Sidebar Header / Brandddd -->
     <div class="sidebar-header">
         <a href="<?= BASE_URL ?>/index.php" class="text-decoration-none d-block">
             <div class="sidebar-brand-icon">
