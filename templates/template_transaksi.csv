@@ -1,0 +1,7 @@
+tanggal;jenis_transaksi;kategori;nominal;keterangan
+2026-11-01;pemasukan;Gaji Utama;10000000;Gaji Pokok Bulanan
+2026-11-02;pengeluaran;Makanan & Minuman;150000;Makan siang resto
+2026-11-03;pengeluaran;Belanja Kebutuhan;450000;Belanja bulanan supermarket
+2026-11-04;pemasukan;Bonus & THR;2000000;Bonus penjualan butik
+2026-11-05;pengeluaran;Transportasi;100000;Bensin dan parkir
+
